@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: envoy-manager-service
+
+server:
+  port: 8089
